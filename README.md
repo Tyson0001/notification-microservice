@@ -20,7 +20,8 @@ This project is a highly scalable micro-service to handle all the notifications 
 - [Install Docker](https://docs.docker.com/engine/install/)
 - Clone this project
 ```bash
-git clone https://github.com/kaushalvivek/notification-microservice.git
+git clone  https://github.com/Tyson0001/notification-microservice.git
+
 cd notification-microservice
 ```
 - Create environment file
